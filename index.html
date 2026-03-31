@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Movie Gallery</title>
+</head>
+<body>
+
+    <nav class="top-nav">
+        <div class="nav-left">
+            <input type="text" class="search-bar" placeholder="Search movies...">
+        </div>
+        <div class="nav-center">
+            <a href="#" class="nav-link active" onclick="goPage('home')">Home</a>
+            <a href="#" class="nav-link" onclick="goPage('categories')">CATEGORIES</a>
+            <a href="#" class="nav-link" onclick="goPage('request')">REQUEST A FILM</a>
+            <a href="#" class="nav-link" onclick="goPage('about')">About Us</a>
+        </div>
+    </nav>
+
+    <div id="page-home" class="page active">
+        <div class="header-container">
+            <img src="img/image-for-left.gif" alt="Camera GIF" class="neon-icon left-icon">
+            <h1 class="gallery-title">Cinematic Masterpieces</h1>
+            <img src="img/download.gif" alt="Film Reel GIF" class="neon-icon right-icon">
+        </div>
+
+        <hr class="neon-hr">
+
+        <section class="hero-section">
+          <div class="hero-content">
+            <div class="hero-featured">FEATURED TONIGHT</div>
+            <h1 class="hero-h1">Cinema<br><span class="hp-text">Reimagined</span><br><span class="hb-text">For The Future</span></h1>
+            <p class="hero-p">Step into a neon-drenched world where every frame tells a story. Explore films across every genre.</p>
+          </div>
+        </section>
+        
+        <div class="gallery-grid">
+            <a href="Movie/inception/index.html" style="text-decoration: none;">
+                <div class="movie-card">
+                    <img src="img/inception.jpg" alt="Inception">
+                    <div class="movie-info">
+                        <h3>Inception</h3>
+                        <p>نهاية غامضة وحلم داخل حلم</p>
+                    </div>
+                </div>
+            </a>
+            <div class="movie-card">
+                <img src="img/1917.jpg" alt="1917">
+                <div class="movie-info">
+                    <h3>1917</h3>
+                    <p>تصوير سينمائي مستمر وحرب طاحنة</p>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="img/howls.jpg" alt="Howl's Moving Castle">
+                <div class="movie-info">
+                    <h3>Howl's Moving Castle</h3>
+                    <p>سحر، خيال، وتحريك رهيب</p>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="img/Shutter Island.jpg" alt="Shutter Island">
+                <div class="movie-info">
+                    <h3>Shutter Island</h3>
+                    <p>Which would be worse: To live as a monster, or to die as a good man?</p>
+                </div>
+            </div>
+        </div><br><br>
+        
+        <div class="gallery-grid">
+            <div class="movie-card">
+                <img src="img/fight club.jpg" alt="">
+                <div class="movie-info">
+                    <h3>Fight Club</h3>
+                    <p>The first rule of Fight Club is: You do not talk about Fight Club</p>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="img/se7en.jpg" alt="se7en">
+                <div class="movie-info">
+                    <h3>Se7en</h3>
+                    <p>The world is a fine place and worth fighting for.' I agree with the second part</p>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="img/fury.jpg" alt="">
+                <div class="movie-info">
+                    <h3>Fury</h3>
+                    <p></p>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="img/benjamin.jpg" alt="The curious case of benjamin">
+                <div class="movie-info">
+                    <h3>The Curious Case Of Benjamin</h3>
+                    <p></p>
+                </div>
+            </div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/Troya.jpg" alt=""><div class="movie-info"><h3>Troy</h3></div></div>
+            <div class="movie-card"><img src="img/gladiator.jpg" alt=""><div class="movie-info"><h3>gladiator</h3></div></div>
+            <div class="movie-card"><img src="img/The revenant.jpg" alt=""><div class="movie-info"><h3>The Revenant</h3></div></div>
+            <div class="movie-card"><img src="img/300.jpg" alt=""><div class="movie-info"><h3>300</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/nightcrawler.jpg" alt=""><div class="movie-info"><h3>Nightcrawler</h3></div></div>
+            <div class="movie-card"><img src="img/Zodiac.jpg" alt=""><div class="movie-info"><h3>Zodiac</h3></div></div>
+            <div class="movie-card"><img src="img/Training Day.jpg" alt=""><div class="movie-info"><h3>Training Day</h3></div></div>
+            <div class="movie-card"><img src="img/prisoners.jpg" alt=""><div class="movie-info"><h3>Prisoners</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/The wolf of wall street.jpg" alt=""><div class="movie-info"><h3>The wolf of wall street</h3></div></div>
+            <div class="movie-card"><img src="img/napoleon.jpg" alt=""><div class="movie-info"><h3>Napoleon</h3></div></div>
+            <div class="movie-card"><img src="img/la la land.jpg" alt=""><div class="movie-info"><h3>la la land</h3></div></div>
+            <div class="movie-card"><img src="img/joker.jpg" alt=""><div class="movie-info"><h3>joker</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/breaking bad.jpg" alt=""><div class="movie-info"><h3>breaking bad</h3></div></div>
+            <div class="movie-card"><img src="img/intersteller.jpg" alt=""><div class="movie-info"><h3>Intersteller</h3></div></div>
+            <div class="movie-card"><img src="img/one battle after another.jpg" alt=""><div class="movie-info"><h3>One Battle After Another</h3></div></div>
+            <div class="movie-card"><img src="img/Batman.jpg" alt=""><div class="movie-info"><h3>The Batman</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/marty supreme.jpg" alt=""><div class="movie-info"><h3>Marty Supreme</h3></div></div>
+            <div class="movie-card"><img src="img/Donnie Brasco.png" alt=""><div class="movie-info"><h3>Donnie Brasco</h3></div></div>
+            <div class="movie-card"><img src="img/In the name of the father.jpg" alt=""><div class="movie-info"><h3>In The Name Of The Father</h3></div></div>
+            <div class="movie-card"><img src="img/Alice in Wonderland.jpg" alt=""><div class="movie-info"><h3>Alice in Wonderland</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/Pirates of the Caribbean.jpeg" alt=""><div class="movie-info"><h3>Pirates of the Caribbean</h3></div></div>
+            <div class="movie-card"><img src="img/Dead Man's Chest.jpg" alt=""><div class="movie-info"><h3>Dead Man's Chest</h3></div></div>
+            <div class="movie-card"><img src="img/At World's End.jpg" alt=""><div class="movie-info"><h3>At World's End</h3></div></div>
+            <div class="movie-card"><img src="img/On Stranger Tides.png" alt=""><div class="movie-info"><h3>Pirates of the Caribbean: On Stranger Tides_</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/Dead Men Tell No Tales.jpg" alt=""><div class="movie-info"><h3>Pirates of the Caribbean: Dead Men Tell No Tales</h3></div></div>
+            <div class="movie-card"><img src="img/jujusto kaisen.jpg" alt=""><div class="movie-info"><h3>Jujusto Kaisen</h3></div></div>
+            <div class="movie-card"><img src="img/Road House.jpg" alt=""><div class="movie-info"><h3>Road House</h3></div></div>
+            <div class="movie-card"><img src="img/Bullet Train (2022).jpg" alt=""><div class="movie-info"><h3>Bullet Train</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/Once Upon a Time In Hollywood.jpg" alt=""><div class="movie-info"><h3>Once Upon a Time In Hollywood</h3></div></div>
+            <div class="movie-card"><img src="img/Princess Mononoke.jpg" alt=""><div class="movie-info"><h3>Princess Mononoke</h3></div></div>
+            <div class="movie-card"><img src="img/Spirited Away.jpg" alt=""><div class="movie-info"><h3>Spirited Away</h3></div></div>
+            <div class="movie-card"><img src="img/Over The Garden Wall .jpg" alt=""><div class="movie-info"><h3>Over The Garden Wall</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/Scarface.jpg" alt=""><div class="movie-info"><h3>Scarface</h3></div></div>
+            <div class="movie-card"><img src="img/ARCANE.jpg" alt=""><div class="movie-info"><h3>ARCANE</h3></div></div>
+            <div class="movie-card"><img src="img/SPIDER-MAN.jpg" alt=""><div class="movie-info"><h3>SPIDER-MAN</h3></div></div>
+            <div class="movie-card"><img src="img/Regular Show.jpg" alt=""><div class="movie-info"><h3>Regular Show</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/DEATH NOTE.jpg" alt=""><div class="movie-info"><h3>DEATH NOTE</h3></div></div>
+            <div class="movie-card"><img src="img/HUNTER X HUNTER.jpg" alt=""><div class="movie-info"><h3>HUNTER X HUNTER</h3></div></div>
+            <div class="movie-card"><img src="img/DEMON SLAYER.jpg" alt=""><div class="movie-info"><h3>DEMON SLAYE</h3></div></div>
+            <div class="movie-card"><img src="img/Demolition (2015)_.jpg" alt=""><div class="movie-info"><h3>Demolition</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/ADENTURE TIME.jpg" alt=""><div class="movie-info"><h3>ADENTURE TIME</h3></div></div>
+            <div class="movie-card"><img src="img/SOLO LEVELING.jpg" alt=""><div class="movie-info"><h3>SOLO LEVELING</h3></div></div>
+            <div class="movie-card"><img src="img/Dororo.jpg" alt=""><div class="movie-info"><h3>Dororo</h3></div></div>
+            <div class="movie-card"><img src="img/CHAINSAW MAN.jpg" alt=""><div class="movie-info"><h3>CHAINSAW MAN</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/Castlevania.jpg" alt=""><div class="movie-info"><h3>Castlevania</h3></div></div>
+            <div class="movie-card"><img src="img/ONE PIECE.jpg" alt=""><div class="movie-info"><h3>ONE PIECE</h3></div></div>
+            <div class="movie-card"><img src="img/BLUDE RUNNER 2049.jpg" alt=""><div class="movie-info"><h3>BLADE RUNNER 2049</h3></div></div>
+            <div class="movie-card"><img src="img/coco.jpg" alt=""><div class="movie-info"><h3>COCO</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/big hero.jpg" alt=""><div class="movie-info"><h3>BIG HERO</h3></div></div>
+            <div class="movie-card"><img src="img/hotel transylvania.jpg" alt=""><div class="movie-info"><h3>HOTEL TRANSYLVANIA 1</h3></div></div>
+            <div class="movie-card"><img src="img/Hotel Transilvania 2 .jpg" alt=""><div class="movie-info"><h3>Hotel Transilvania 2</h3></div></div>
+            <div class="movie-card"><img src="img/Hotel Transylvania 3 A Monster Vacation.jpg" alt=""><div class="movie-info"><h3>Hotel Transylvania 3 A Monster Vacation</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/Madagascar.jpg" alt=""><div class="movie-info"><h3>Madagascar</h3></div></div>
+            <div class="movie-card"><img src="img/rise of the planet of the apes.jpg" alt=""><div class="movie-info"><h3>RISE OF THE PLANET OF THE APES</h3></div></div>
+            <div class="movie-card"><img src="img/WAR FOR THE PLANET OF THE APES.jpg" alt=""><div class="movie-info"><h3>WAR FOR THE PLANET OF THE APES</h3></div></div>
+            <div class="movie-card"><img src="img/Kingdom of the Planet of the Apes .jpg" alt=""><div class="movie-info"><h3>Kingdom of the Planet of the Apes</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/Jumanji.jpg" alt=""><div class="movie-info"><h3>Jumanji</h3></div></div>
+            <div class="movie-card"><img src="img/Aladdin.jpg" alt=""><div class="movie-info"><h3>Aladdin</h3></div></div>
+            <div class="movie-card"><img src="img/SUICIDE SQUAD.jpg" alt=""><div class="movie-info"><h3>SUICIDE SQUAD</h3></div></div>
+            <div class="movie-card"><img src="img/Enola Holmes.jpg" alt=""><div class="movie-info"><h3>Enola Holmes.jpg</h3></div></div>
+        </div><br><br>
+        <div class="gallery-grid">
+            <div class="movie-card"><img src="img/WEDNESDAY.jpg" alt=""><div class="movie-info"><h3>WEDNESDAY</h3></div></div>
+            <div class="movie-card"><img src="img/SQUID GAME.jpg" alt=""><div class="movie-info"><h3>SQUID GAME</h3></div></div>
+            <div class="movie-card"><img src="img/MONEY HEIST.jpg" alt=""><div class="movie-info"><h3>MONEY HEIST</h3></div></div>
+            <div class="movie-card"><img src="img/THE BOYS.jpg" alt=""><div class="movie-info"><h3>THE BOYS</h3></div></div>
+        </div>
+    </div> <div id="page-categories" class="page">
+        <h2 class="page-title">Categories</h2>
+        <div class="categories-container">
+            <div class="cat-box">HORROR</div>
+            <div class="cat-box">THRILLER</div>
+            <div class="cat-box">CRIME</div>
+            <div class="cat-box">SCI FI</div>
+            <div class="cat-box">PSYCHOLOGICAL</div>
+            <div class="cat-box">ACTION</div>
+            <div class="cat-box">ANIMATION</div>
+            <div class="cat-box">ANIME</div>
+            <div class="cat-box">TV SERIES</div>
+            <div class="cat-box">COMEDY</div>
+            <div class="cat-box">DOCUMENTARY</div>
+        </div>
+    </div>
+
+    <div id="page-request" class="page">
+        <div class="request-container">
+            <h2 class="page-title">Request a Film</h2>
+            <p class="request-text">وصف توضيحي اذا لم تجد الفلم الخاص بك بالموقع الخاص بنا الرجاء كتابه اسم الفلم -ملسلسل- انمي - كارتون ايشي وراح اضيفه بالموقع</p>
+            <input type="text" class="request-input" placeholder="Type the name here...">
+            <button class="request-btn">Submit Request</button>
+        </div>
+    </div>
+
+    <div id="page-about" class="page">
+        <div class="about-container">
+            <h2 class="page-title">About Us</h2>
+            <p class="about-text">Welcome to Cinematic Masterpieces. Follow us on our social media platforms for the latest updates.</p>
+            <div class="social-links">
+                <a href="#" class="social-btn">Instagram Placeholder</a>
+                <a href="#" class="social-btn">Twitter Placeholder</a>
+                <a href="#" class="social-btn">Discord Placeholder</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function goPage(pageId) {
+            // إخفاء كل الصفحات
+            document.querySelectorAll('.page').forEach(function(page) {
+                page.classList.remove('active');
+            });
+            // إظهار الصفحة المطلوبة
+            document.getElementById('page-' + pageId).classList.add('active');
+
+            // تغيير لون الرابط الفعال في الشريط العلوي
+            document.querySelectorAll('.nav-link').forEach(function(link) {
+                link.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            // يرجعك لبداية الصفحة عند التنقل
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
